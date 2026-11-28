@@ -1,0 +1,28 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 1,
+    "m_PathID": -508100289043469563
+  },
+  "m_Name": "SpineHandCard_13021003_Atlas",
+  "serializedMaterialOverrides": [],
+  "textureLoadingMode": 0,
+  "onDemandTextureLoader": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "atlasFile": {
+    "m_FileID": 0,
+    "m_PathID": -6658748446696250088
+  },
+  "materials": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -8290339151199461435
+    }
+  ]
+}

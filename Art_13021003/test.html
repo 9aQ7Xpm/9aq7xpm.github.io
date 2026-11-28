@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="https://unpkg.com/@esotericsoftware/spine-player@4.3.*/dist/spine-player.css">
+    <script src="https://unpkg.com/@esotericsoftware/spine-player@4.3.*/dist/iife/spine-player.js"></script>
+</head>
+<body>
+    <div id="player-container"></div>
+    <script>
+        new spine.SpinePlayer("player-container", {
+            skelUrl: "./SpineHandCard_13021003/SpineHandCard_13021003.skel",
+            atlasUrl: "./SpineHandCard_13021003/SpineHandCard_13021003.atlas",
+            showControls: false,
+            alpha: true,
+            backgroundColor: "#00000000",
+            showContents: true,
+            success: function (player) {
+                var names = player.skeleton.data.animations.map(function (a) { return a.name; });
+                console.log("可用的动画名：", names);
+                if (names.length > 0) {
+                    player.setAnimation(names[0]);
+                }
+                var slot = player.skeleton.findSlot("你的光效插槽名");
+                if (slot) {
+                    slot.color.a = 1;
+                    var attachment = player.skeleton.getAttachment(slot.data.index, "附件名");
+                    if (attachment) {
+                        slot.setAttachment(attachment);
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>

@@ -35,6 +35,7 @@ const charaMap = {
     "127" : "邦妮",
     "128" : "玲玲",
     "129" : "赛克斯",
+    "130" : "苍鲤",
     "301" : "超绝最可爱天使酱",
     "302" : "主播女孩",
     "303" : "吉尔·斯汀雷",
@@ -71,8 +72,8 @@ async function getFileURL(ID = '102') {
 
 function randomNumber2string(){
     const rand = (min, max) => Math.floor(Math.random() * (max - min + 1)) + min;
-    const choice = rand(1, 35);
-    let result = choice <= 29 ? rand(101, 129) : rand(301, 306);
+    const choice = rand(1, 36);
+    let result = choice <= 30 ? rand(101, 130) : rand(301, 306);
     return String(result)
 }
 
